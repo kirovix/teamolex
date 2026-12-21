@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff1b8"/>
+      <stop offset="50%" stop-color="#ffd76a"/>
+      <stop offset="100%" stop-color="#e08a1a"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a1420"/>
+      <stop offset="100%" stop-color="#0b0710"/>
+    </linearGradient>
+  </defs>
+  <!-- background -->
+  <rect width="512" height="512" rx="112" fill="#07060c"/>
+  <!-- shield -->
+  <path d="M256 70 L400 118 L400 260 C400 350 336 412 256 444 C176 412 112 350 112 260 L112 118 Z"
+        fill="url(#shield)" stroke="url(#gold)" stroke-width="12" stroke-linejoin="round"/>
+  <!-- inner border -->
+  <path d="M256 94 L378 134 L378 260 C378 336 324 388 256 416 C188 388 134 336 134 260 L134 134 Z"
+        fill="none" stroke="#ffd76a" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- crown -->
+  <path d="M170 220 L196 172 L234 204 L256 158 L278 204 L316 172 L342 220 Z"
+        fill="url(#gold)"/>
+  <rect x="170" y="222" width="172" height="18" rx="4" fill="url(#gold)"/>
+  <circle cx="196" cy="172" r="7" fill="#fff1b8"/>
+  <circle cx="256" cy="158" r="8" fill="#fff1b8"/>
+  <circle cx="316" cy="172" r="7" fill="#fff1b8"/>
+  <!-- letters -->
+  <text x="256" y="335" text-anchor="middle" font-family="Georgia, serif" font-size="84" font-weight="700" letter-spacing="4" fill="url(#gold)">SU</text>
+</svg>
